@@ -11,6 +11,6 @@
     * `sudo ./make install`
 
 * Append library location in /usr/local/lib/libspnav.so.0 to LD_LIBRARY_PATH
-    * LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib/libspnav.so.0" 
+    * `LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib/libspnav.so.0" `
 * Export the variable
-    * export LD_LIBRARY_PATH
+    * `export LD_LIBRARY_PATH`
