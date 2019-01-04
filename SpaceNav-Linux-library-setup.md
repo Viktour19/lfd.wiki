@@ -12,5 +12,5 @@
 
 * Append library location in /usr/local/lib/libspnav.so.0 to LD_LIBRARY_PATH
     * LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib/libspnav.so.0" 
-    *Export the variable
+* Export the variable
     * export LD_LIBRARY_PATH
