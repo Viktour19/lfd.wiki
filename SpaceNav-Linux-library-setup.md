@@ -1,6 +1,6 @@
 
 * Install spacenavd using apt-get
- * `sudo apt-get install spacenavd`
+    * `sudo apt-get install spacenavd`
 
 * Install libspnav for spnav.h from this codebase - https://github.com/FreeSpacenav/libspnav
 
