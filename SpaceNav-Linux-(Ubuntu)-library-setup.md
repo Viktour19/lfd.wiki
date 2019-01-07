@@ -14,3 +14,5 @@
     * `LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib/libspnav.so.0" `
 * Export the variable
     * `export LD_LIBRARY_PATH`
+* To test the setup, build and run the demo application located in https://github.com/Viktour19/lfd/tree/master/spacenavDemo
+
